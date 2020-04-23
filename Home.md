@@ -31,6 +31,6 @@
    * Go to a new terminal and go into the running container's shell
      `docker exec -it <container_id> sh
 
-6. Stop the container from running
+6. Stop the container from running<br/>
    `Ctrl-C` if not running in background.<br/>
    `docker kill nuttyoctopus/docker-node` if running in background.
