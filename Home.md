@@ -32,5 +32,5 @@
      `docker exec -it <container_id> sh
 
 6. Stop the container from running
-   `Ctrl-C` if not running in background.
+   `Ctrl-C` if not running in background.<br/>
    `docker kill nuttyoctopus/docker-node` if running in background.
