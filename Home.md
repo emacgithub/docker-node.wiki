@@ -18,9 +18,6 @@
    * Create Docker Image<br/>
      `docker build . -t nuttyoctopus/docker-node`
 
-   * Stop the container
-     `docker kill nuttyoctopus/docker-node`
-
 3. Run docker image
    * Create Docker Container with port forwarding from port 8083 inside container to port 8100 outside of container <br/>
      `docker run -p 8100:8083 nuttyoctopus/docker-node`
