@@ -13,7 +13,7 @@
       `Ctl-c`
 
 2. Create a docker image of node express app
-   * Create Dockerfile that copies node express into the docker image (See code)
+   * Create `Dockerfile` that copies node express into the docker image (See code)
    * Create a `.gitignore` and `.dockerignore` file and put `node_modules` in them so it doesn't get committed to github and it doesn't copy it into the image since npm install will create it
    * Create Docker Image<br/>
      `docker build . -t nuttyoctopus/docker-node`
