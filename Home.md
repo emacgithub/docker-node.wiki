@@ -26,9 +26,9 @@
    * `localhost:8100` or `curl localhost:8100`
 
 5. Examine the running container
-   * Get the container id
+   * Get the container id<br/>
      `docker ps`
-   * Go to a new terminal and go into the running container's shell
+   * Go to a new terminal and go into the running container's shell<br/>
      `docker exec -it <container_id> sh`
 
 6. Stop the container from running<br/>
